@@ -1,0 +1,157 @@
+* { 
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f2f4f8;
+  color:#222;
+}
+/* dont touch, took forever to get this right */
+
+header {
+  background: #2d5be3;
+  color: white;
+  text-align: center;
+  padding: 24px 16px;
+}
+
+main {
+  max-width: 850px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+margin-bottom: 14px;
+ font-size: 20px;
+ }
+
+/* form */
+.task-form {
+display: flex;
+ gap: 12px;
+ align-items: flex-end;
+ }
+.field {
+ display: flex;
+ flex-direction: column;
+ gap: 5px;
+}
+.field:first-child {
+ flex: 1;
+}
+label {
+ font-size: 14px;
+ font-weight: bold;
+}
+
+input[type="text"], input[type="date"], select {
+  height: 38px;
+  padding: 0 10px;
+  border: 1px solid #bbb;
+  border-radius: 5px;
+}
+
+button {
+  border: 1px solid #bbb;
+  background: white;
+  padding: 7px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.add-btn {
+  height: 38px;
+  background: #2d5be3;
+  color: white;
+  border: none;
+}
+
+/* filter buttons */
+.filters {
+display: flex;
+ gap: 8px;
+ margin-bottom: 14px;
+}
+.filters .active {
+ background: #2d5be3;
+color: white;
+ border-color: #2d5be3;
+ }
+
+/* task list */
+.task-list {
+ list-style: none;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.title {
+ flex: 1;
+}
+time {
+font-size: 14px;
+ color: #666;
+}
+.actions {
+ display: flex;
+ gap: 6px;
+}
+.delete {
+ color: #c62828;
+border-color: #c62828;
+ }
+
+/* priority colors */
+.priority {
+  width: 72px;
+  text-align: center;
+  padding: 3px 0;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: bold;
+}
+.low {
+  background: #dcf5dd;
+  color: #1b6e20;
+}
+.medium {
+background: #fff0c9;
+ color: #8a5a00;
+}
+.high {
+ background:#fddcdc;
+ color: #b3261e;
+}
+/* TODO: maybe add an "urgent" level too */
+
+/* completed task */
+.completed .title {
+text-decoration: line-through;
+ color: #888;
+}
+
+footer {
+ text-align: center;
+padding: 16px;
+ color: #666;
+ font-size: 14px;
+}
+
